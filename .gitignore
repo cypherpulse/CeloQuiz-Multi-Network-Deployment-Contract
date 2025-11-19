@@ -1,0 +1,59 @@
+# Compiler files
+cache/
+out/
+artifacts/
+
+# Ignores development broadcast logs
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+
+# Dotenv file
+.env
+.env.*
+!.env.example
+
+# Foundry files
+lcov.info
+lcov/
+
+# Node modules (if using npm/yarn)
+node_modules/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keystores (VERY IMPORTANT - Never push these!)
+keystore/
+.foundry/keystores/
+*.keystore
+*.json.key
+
+# Private keys and sensitive data
+*.key
+*.pem
+private_key.txt
+
+# Build files
+build/
+dist/
+
+# Test coverage
+coverage/
+coverage.json
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
