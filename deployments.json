@@ -1,0 +1,18 @@
+{
+  "CeloQuiz": {
+    "celoSepolia": {
+      "address": "0xda020CCF37fA621d0d2EbA36B1c4bB7a45F5ebcE",
+      "chainId": 11142220,
+      "explorer": "https://celo-sepolia.blockscout.com/address/0xda020CCF37fA621d0d2EbA36B1c4bB7a45F5ebcE",
+      "verified": true,
+      "deployedAt": "2025-11-19"
+    },
+    "baseSepolia": {
+      "address": "0x783c60e7a15a857107ce47d358e4b313aec73cfd",
+      "chainId": 84532,
+      "explorer": "https://sepolia.basescan.org/address/0x783c60e7a15a857107ce47d358e4b313aec73cfd",
+      "verified": true,
+      "deployedAt": "2025-11-19"
+    }
+  }
+}
