@@ -57,3 +57,7 @@ logs/
 # Temporary files
 tmp/
 temp/
+
+# scripts
+*.ps1
+*.ps
